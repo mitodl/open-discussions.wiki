@@ -24,11 +24,23 @@ Go to this URL, substituting your base URL and admin username
 
     https://your.reddit.base.url.here/api/v1/generate_refresh_token?username=your_admin_username_here
 
-You should see a JSON object being returned with an access and refresh token.
+You should see a JSON object being returned with an access and refresh token. If this fails, check that you have this configuration in reddit:
+
+    [secrets]
+    generate_refresh_token_client_id = client_id
+
+Where `client_id` matches the value of `OPEN_DISCUSSIONS_REDDIT_CLIENT_ID`
 
 Also verify that:
  - both base URLs end with `odl.mit.edu`, to match the value set for the cookie domain above.
  - `OPEN_DISCUSSIONS_JWT_SECRET` matches between open-discussions and micromasters.
  - A user exists on open-discussions with the same username as the value for `OPEN_DISCUSSIONS_API_USERNAME`
  - The right feature flags are turned on in micromasters: `FEATURE_OPEN_DISCUSSIONS_CREATE_CHANNEL_UI`, `FEATURE_OPEN_DISCUSSIONS_POST_UI`, `FEATURE_OPEN_DISCUSSIONS_USER_SYNC`.
- - 
+
+# Setup
+ - On micromasters run `./manage.py backfill_discussion_users` and wait until the celery task completes. Check that there are no celery errors.
+
+To validate that the applications work correctly:
+ - Login as a user and view `/dashboard'. You should see a list of recent posts (this list will probably be empty at this point).
+ - Login as a user with a staff role. Go to `/learners` and check that you see a button to create a discussion channel.
+ - Open your browser console. Go to `/discussions`. You should be redirected to open-discussions front page. You should see no relevant console errors.
