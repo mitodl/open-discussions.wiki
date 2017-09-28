@@ -32,7 +32,7 @@ Go to this URL, substituting your base URL and admin username
 
     https://your.reddit.base.url.here/api/v1/generate_refresh_token?username=your_admin_username_here
 
-You should see a JSON object being returned with an access and refresh token. If this fails, check that you have this configuration in reddit:
+You should see a JSON object being returned with an access and refresh token. If this fails, check that `refresh_token` is part of the list of plugins. Also check that you have this configuration in reddit:
 
     [secrets]
     generate_refresh_token_client_id = client_id
