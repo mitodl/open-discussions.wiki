@@ -24,7 +24,7 @@ Verify that these environment variables look right:
 
 ### reddit
 
-Verify that access to reddit is protected using `OPEN_DISCUSSIONS_REDDIT_ACCESS_TOKEN` in the header. You should not be able to see reddit without this token in your header.
+Verify that access to reddit is protected using `OPEN_DISCUSSIONS_REDDIT_ACCESS_TOKEN` in the header. You should not be able to see reddit without this token in your header. This URL should match `OPEN_DISCUSSIONS_REDDIT_URL`
 
 On the reddit instance go to `/prefs/apps`. Verify that `OPEN_DISCUSSIONS_REDDIT_CLIENT_ID` matches the value right under the title of one of the 'developed applications'. Click 'edit' and match the 'secret' to `OPEN_DISCUSSIONS_REDDIT_SECRET`.
 
