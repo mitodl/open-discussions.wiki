@@ -20,7 +20,7 @@ Verify that these environment variables look right:
  - `OPEN_DISCUSSIONS_REDDIT_URL` - should be the base URL for reddit, formatted like `https://discussions-reddit-ci.odl.mit.edu`
  - `OPEN_DISCUSSIONS_REDDIT_ACCESS_TOKEN` - should look like an access token
  - `OPEN_DISCUSSIONS_JWT_SECRET` - should look like a secret
- - `OPEN_DISCUSSIONS_CORS_ORIGIN_WHITELIST` - should be a list of one item, the micromasters host. For example: `micromasters-ci.odl.mit.edu`
+ - `OPEN_DISCUSSIONS_CORS_ORIGIN_WHITELIST` - should be a list of one item, the micromasters host. For example: `['micromasters-ci.odl.mit.edu']`
 
 ### reddit
 
