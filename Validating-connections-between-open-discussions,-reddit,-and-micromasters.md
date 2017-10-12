@@ -7,6 +7,7 @@ Verify that these environment variables look right:
  - `OPEN_DISCUSSIONS_API_USERNAME` - should be a username
  - `OPEN_DISCUSSIONS_BASE_URL` - The absolute base URL for the open-discussions instance, formatted like `https://discussions-ci.odl.mit.edu/`
  - `OPEN_DISCUSSIONS_COOKIE_DOMAIN` - should be odl.mit.edu
+ - `OPEN_DISCUSSIONS_COOKIE_NAME` - should match the value for open-discussions set below
  - `OPEN_DISCUSSIONS_JWT_SECRET` - should look like a secret
  - `OPEN_DISCUSSIONS_REDIRECT_URL` - should be the same as OPEN_DISCUSSIONS_BASE_URL
  - `MICROMASTERS_CORS_ORIGIN_WHITELIST` - should be a list of one item, the open-discussions host (same as from `OPEN_DISCUSSIONS_BASE_URL`) `['discussions-ci.odl.mit.edu']`
@@ -21,6 +22,7 @@ Verify that these environment variables look right:
  - `OPEN_DISCUSSIONS_REDDIT_ACCESS_TOKEN` - should look like an access token
  - `OPEN_DISCUSSIONS_JWT_SECRET` - should look like a secret
  - `OPEN_DISCUSSIONS_CORS_ORIGIN_WHITELIST` - should be a list of one item, the micromasters host. For example: `['micromasters-ci.odl.mit.edu']`
+ - `OPEN_DISCUSSIONS_COOKIE_NAME` - should be some value, matching the same environment variable on micromasters, and unique between deployments on the same domain
 
 ### reddit
 
