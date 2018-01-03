@@ -4,7 +4,7 @@
 
 Verify that these environment variables look right:
 
- - `OPEN_DISCUSSIONS_API_USERNAME` - should be a username
+ - `OPEN_DISCUSSIONS_API_USERNAME` - should be the username of an already existing account on open-discussions (i.e. you need to create it if it does not already exist)
  - `OPEN_DISCUSSIONS_BASE_URL` - The absolute base URL for the open-discussions instance, formatted like `https://discussions-ci.odl.mit.edu/`
  - `OPEN_DISCUSSIONS_COOKIE_DOMAIN` - should be odl.mit.edu
  - `OPEN_DISCUSSIONS_COOKIE_NAME` - should match the value for open-discussions set below
